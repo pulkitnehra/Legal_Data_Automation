@@ -1,0 +1,18 @@
+
+# Ignore database files
+trademark_disputes.db
+
+# Ignore sample data insert script
+sample_data_insert.py
+
+# Ignore PDF templates and extracted markdown
+Extracted_Patent_Template.md
+
+# Ignore Python cache and environment
+__pycache__/
+*.pyc
+.env
+
+# Ignore all files in uploaded_docs but keep the folder
+uploaded_docs/*
+!uploaded_docs/.gitkeep
